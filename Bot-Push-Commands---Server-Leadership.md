@@ -17,7 +17,7 @@ The most powerful of the bot push commands are only accessible to server members
 
 `$pushsetup "2" "March 2nd" "30" "Guild Leader" "This is an example stone push!" "Guild Inviter"`
 
-#pushdelete
+## pushdelete
 
 Looks in the Discord channel to see if there is any push and deletes it.
 
@@ -25,7 +25,7 @@ Looks in the Discord channel to see if there is any push and deletes it.
 
 `$pushdelete`
 
-#updateinviter
+## updateinviter
 
 Updates the guild inviter role name. Due to how powerful the AHK script is, only Server Leadership may change the inviter. If the value is set to "bot" and the AHK_INVITER variable is set to true in the .env file, the bot will try to use the AHK script to send invites using your IOURPG client. This makes the updateinviter command ideal to toggle the bot inviter on and off without restarting the bot. This value has to be exactly the same as the Discord role name.
 
