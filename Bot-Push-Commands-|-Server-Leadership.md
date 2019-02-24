@@ -1,5 +1,3 @@
-# Bot Push Commands | Server Leadership
-
 The most powerful of the bot push commands are only accessible to server members with the server leadership role id, which set in the .env file.
 
 ## pushsetup
